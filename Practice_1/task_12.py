@@ -1,11 +1,10 @@
 # задача 12
 
 def shortest_distance(kilometers, meters):
-    km_in_meters = kilometers * 1000
-    return min(km_in_meters, meters)
+    return min(kilometers * 1000, meters)
 
-user_km = int(input("Введите расстояние в километрах: "))
-user_m = int(input("Введите расстояние в метрах: "))
-result = shortest_distance(user_km, user_m)
-print(f"Наименьшее расстояние в метрах: {result}")
 
+if __name__ == "__main__":
+    user_km = float(input("Введите расстояние в километрах: "))
+    user_m = float(input("Введите расстояние в метрах: "))
+    print("Наименьшее расстояние в метрах:", shortest_distance(user_km, user_m))

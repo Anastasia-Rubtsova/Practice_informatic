@@ -8,6 +8,8 @@ def compare(m, n):
     else:
         return "The numbers are equal"
 
-m = int(input("Введите число m для сравнения: "))
-n = int(input("Введите число n для сравнения: "))
-print(compare(m, n))
+
+if __name__ == "__main__":
+    m = int(input("Введите число m: "))
+    n = int(input("Введите число n: "))
+    print(compare(m, n))

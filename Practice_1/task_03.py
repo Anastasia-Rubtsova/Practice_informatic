@@ -5,6 +5,8 @@ def is_divisor(a, b):
         return False
     return b % a == 0
 
-a = int(input("Введите число делитель: "))
-b = int(input("Введите число делимое: "))
-print(is_divisor(a, b))
+
+if __name__ == "__main__":
+    a = int(input("Введите делитель: "))
+    b = int(input("Введите делимое: "))
+    print(is_divisor(a, b))

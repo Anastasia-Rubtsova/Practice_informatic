@@ -1,10 +1,10 @@
-a = int(input("Введите начало диапазона: "))
-b = int(input("Введите конец диапазона: "))
-
 def sum_interval(a, b):
     start = min(a, b)
     end = max(a, b)
-    total = (start + end) * (end - start + 1) // 2
-    return total
+    return (start + end) * (end - start + 1) // 2
 
-print("Расчёты сложения чисел с диапазона:", sum_interval(a, b))
+
+if __name__ == "__main__":
+    a = int(input("Введите начало диапазона: "))
+    b = int(input("Введите конец диапазона: "))
+    print("Сумма чисел в диапазоне:", sum_interval(a, b))

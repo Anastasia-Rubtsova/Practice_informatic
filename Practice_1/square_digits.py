@@ -1,17 +1,11 @@
 def square_digits(n):
-    result = ''
+    result = ""
     for char in str(n):
         digit = int(char)
-        square = digit ** 2
-        result += str(square)
-    return result
+        result += str(digit ** 2)
+    return int(result)
 
-try:
-    n = input("Введите число для возведения цифр в квадрат: ")
-    if not n.isdigit():
-        print("Ошибка: введите только цифры.")
-    else:
-        result = square_digits(n)
-        print("Результат:", result)
-except Exception as e:
-    print(f"Ошибка: {e}")
+
+if __name__ == "__main__":
+    n = int(input("Введите число: "))
+    print("Результат:", square_digits(n))

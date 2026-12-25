@@ -1,7 +1,5 @@
 # задача 11
 
-import random
-
 def guests_by_seat(seats):
     n = len(seats)
     result = [0] * n
@@ -9,11 +7,14 @@ def guests_by_seat(seats):
         result[seats[k] - 1] = k + 1
     return result
 
-N = int(input("Введите количество мест, которые будут занимать гости: "))
-if 0 < N <= 20000:
-    random_seats = random.sample(range(1, N + 1), N)
-    guests_order = guests_by_seat(random_seats)
-    print("Рандомные места (вход):", random_seats)
-    print("Кто где сидит (ответ):", guests_order)
-else:
-    print("Неверное количество мест (должно быть от 1 до 20 000)")
+
+if __name__ == "__main__":
+    import random
+
+    n = int(input("Введите количество мест: "))
+    if 0 < n <= 20000:
+        random_seats = random.sample(range(1, n + 1), n)
+        print("Места (вход):", random_seats)
+        print("Кто где сидит (ответ):", guests_by_seat(random_seats))
+    else:
+        print("Неверное количество мест (должно быть от 1 до 20 000)")

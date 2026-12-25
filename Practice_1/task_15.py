@@ -7,7 +7,8 @@ def days_in_month(month, year):
             return 29
     return days[month - 1]
 
-user_month = int(input("Введите номер месяца (1-12): "))
-user_year = int(input("Введите четырехзначный год: "))
-result = days_in_month(user_month, user_year)
-print(f"Количество дней в этом месяце: {result}")
+
+if __name__ == "__main__":
+    user_month = int(input("Введите номер месяца (1-12): "))
+    user_year = int(input("Введите четырехзначный год: "))
+    print("Количество дней в этом месяце:", days_in_month(user_month, user_year))

@@ -3,11 +3,11 @@
 def multiplication_table(n):
     table = []
     for i in range(1, 11):
-        result = n * i
-        table.append(f"{n} x {i} = {result}")
+        table.append(f"{n} x {i} = {n * i}")
     return table
 
-user_number = int(input("Введите число для таблицы умножения: "))
-my_table = multiplication_table(user_number)
-for line in my_table:
-    print(line)
+
+if __name__ == "__main__":
+    user_number = int(input("Введите число для таблицы умножения: "))
+    for line in multiplication_table(user_number):
+        print(line)
